@@ -1,95 +1,68 @@
-# Explore-Mars 🚀
+<h1 align="center">Explore: Mars</h1>
 
-## Table of Contents 📜
+<p align="center"><b>Drive the Perseverance rover across Jezero Crater, right in your browser.</b></p>
 
-- [About](#about)
-- [Features](#features)
-- [Tech Stack](#tech-stack)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Project Structure](#project-structure)
-- [Contributing](#contributing)
-- [License](#license)
-- [Footer](#footer)
+<p align="center">
+  <a href="https://explore-mars1.netlify.app"><img src="https://img.shields.io/badge/Play_now-c2410c?style=for-the-badge" alt="Play now"/></a>
+</p>
 
-## About 🔭
+<p align="center">
+  <a href="https://explore-mars1.netlify.app"><img src="docs/menu.jpg" width="100%" alt="Main menu with the Perseverance rover standing on the Martian surface"/></a>
+</p>
 
-This repository, named 'Explore-Mars', is a project that appears to be a starting point for exploring Mars. Based on the minimal provided information and code analysis, the project's primary focus is likely related to Mars exploration, potentially involving data visualization, mission simulation, or geographical analysis.
+## The mission
 
-## Features ✨
+Land in Jezero Crater, find three kinds of rock and soil, and bring their story home. Navigate to each science target, stop the rover, collect a sample and photograph what you find.
 
-Since the provided code analysis is limited to a single README file with just the title, specific features cannot be extracted. However, based on the project name, potential features could include:
+- **Drive a six-wheel rover** with separate front and rear steering
+- **Collect three geological samples** at marked science targets
+- **Take photographs** and keep them in your mission archive
+- **Watch the conditions:** battery, temperature, wind, atmosphere and local Mars time
+- **Manage your power** by stopping to recharge
+- **Switch between four cameras** and aim the mast camera yourself
 
-- **Mars Data Visualization**: Displaying topographical maps, rover landing sites, or atmospheric data.
-- **Mission Simulation**: Simulating aspects of Mars missions.
-- **Exploration Tools**: Providing tools to analyze or interact with Mars-related information.
+<p align="center">
+  <img src="docs/gameplay.jpg" width="100%" alt="In-game view of the rover with the navigation map, battery, weather and controls"/>
+</p>
 
-## Tech Stack 💻
+## Controls
 
-- **Language:** Markdown (based on the analyzed file).
+| Key | Action |
+|:--|:--|
+| `W` / `S` | Drive forward / reverse |
+| `Q` / `E` | Steer the front wheels left / right |
+| `A` / `D` | Steer the rear wheels left / right |
+| Arrow keys | Pan and tilt the mast camera |
+| `C` | Change camera |
+| `P` | Take a photograph |
+| `R` | Collect a sample (stop the rover first) |
+| `H` | Show or hide the controls |
+| `Esc` | Pause or resume |
 
-*Note: The primary language and tech stack are undetermined due to the limited scope of the provided code analysis. Further code files would be needed for a comprehensive assessment.*
+**Tip:** steer the front and rear wheels in opposite directions for a tighter turn.
 
-## Installation 🛠️
+## Play it
 
-As no code files other than the README were analyzed, there are no specific installation instructions or dependencies to report.
+The easiest way is online: **[explore-mars1.netlify.app](https://explore-mars1.netlify.app)**. Use a desktop browser with WebGL 2 and a keyboard. Headphones are recommended.
 
-To get started, you would typically:
+To run your own copy, clone the repository and serve the folder:
 
-1.  **Clone the repository**:
-    ```bash
-    git clone https://github.com/Sadman8/Explore-Mars.git
-    cd Explore-Mars
-    ```
-2.  **Install dependencies** (if any are identified in future analysis).
-3.  **Set up environment variables** (if required).
+```bash
+git clone https://github.com/Sadman8/Explore-Mars.git
+cd Explore-Mars
+python3 -m http.server 8000
+```
 
-*Please refer to further documentation or code analysis for specific installation steps.*
+Then open <http://localhost:8000/explore-mars-html.html>. The whole game is in that one file (about 18 MB), so there is nothing to install or build.
 
-## Usage 🛰️
+## Good to know
 
-Given the minimal information, specific usage examples are not available. However, a project named 'Explore-Mars' might be used for:
+- Built with **JavaScript**, **Three.js** and **WebGL 2**.
+- Photographs, samples and mission logs stay in your own browser.
+- Some details are changed for gameplay. For example, the solar charging is fictional: the real Perseverance runs on a nuclear power source (an RTG).
 
-- **Educational Purposes**: Learning about Mars geology, atmosphere, and past/future missions.
-- **Data Exploration**: Analyzing publicly available Mars data (e.g., from NASA).
-- **Personal Projects**: As a foundation for further development in space exploration software.
+## Credits
 
-*To use this project, you would typically run an entry point script or application after installation.*
+Created by [Shadman Hussain Shahib](https://github.com/Sadman8) with **ExoByte Squad**.
 
-## Project Structure 📂
-
-Based on the analysis, the project contains the following file:
-
--   `README.md`: The main documentation file for the repository.
-
-*A more detailed project structure would be available with analysis of more files.*
-
-## Contributing 🤝
-
-We welcome contributions to improve 'Explore-Mars'! If you have suggestions or find issues, please:
-
-1.  **Fork the repository**.
-2.  **Create a new branch** (`git checkout -b feature/your-feature-name`).
-3.  **Make your changes**.
-4.  **Commit your changes** (`git commit -m 'Add some feature'`).
-5.  **Push to the branch** (`git push origin feature/your-feature-name`).
-6.  **Open a Pull Request**.
-
-Please ensure your contributions align with the project's goals and existing code patterns.
-
-## License 📄
-
-This project does not specify a license. It's recommended to choose an open-source license (like MIT, Apache 2.0, etc.) to clarify how others can use and contribute to your code.
-
-## Footer 
-
----
-
-:copyright: **Explore-Mars** | [GitHub Repository](https://github.com/Sadman8/Explore-Mars) | Author: Sadman8
-
-[![GitHub stars](https://img.shields.io/github/stars/Sadman8/Explore-Mars?style=social)](https://github.com/Sadman8/Explore-Mars/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/Sadman8/Explore-Mars?style=social)](https://github.com/Sadman8/Explore-Mars/forks)
-
-Feel free to **star ⭐**, **fork 🍴**, or **create an issue** 🚩 if you encounter any problems or have suggestions!
-
-
+Found a bug or have an idea? [Open an issue](https://github.com/Sadman8/Explore-Mars/issues). If you enjoyed the drive, a star helps other people find it.
